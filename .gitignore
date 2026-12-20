@@ -1,0 +1,17 @@
+# Ignore local MongoDB data folder
+db_data/
+
+# Ignore node_modules
+node_modules/
+backend/node_modules/
+frontend/my-app/node_modules/
+
+# Ignore production builds
+frontend/my-app/dist/
+dist/
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
