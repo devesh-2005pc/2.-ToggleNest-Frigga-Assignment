@@ -10,7 +10,11 @@ The problem it addresses is fragmented project coordination: team members need o
 - **Backend:** [https://two-togglenest-frigga-assignment.onrender.com](https://two-togglenest-frigga-assignment.onrender.com)
 - **GitHub Repository:** [https://github.com/devesh-2005pc/2.-ToggleNest-Frigga-Assignment](https://github.com/devesh-2005pc/2.-ToggleNest-Frigga-Assignment)
 
-The frontend deployment was reachable during README validation. The backend deployment returned HTTP `503` during that validation.
+The backend subsequently deployed successfully, with Render logs confirming that the server started and MongoDB connected.
+
+## Demo
+
+Watch the [recorded application demo](screenshots/Frigga_Assignment_Demo.mp4). The video demonstrates the ToggleNest application workflow.
 
 ## Features and Functionality
 
